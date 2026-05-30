@@ -1,0 +1,29 @@
+{
+  "trained_at_utc": "2026-05-30T07:08:18.335901+00:00",
+  "test_roc_auc": 0.8398,
+  "n_train_rows": 5634,
+  "n_test_rows": 1409,
+  "features": [
+    "tenure",
+    "MonthlyCharges",
+    "TotalCharges",
+    "gender",
+    "SeniorCitizen",
+    "Partner",
+    "Dependents",
+    "PhoneService",
+    "MultipleLines",
+    "InternetService",
+    "OnlineSecurity",
+    "OnlineBackup",
+    "DeviceProtection",
+    "TechSupport",
+    "StreamingTV",
+    "StreamingMovies",
+    "Contract",
+    "PaperlessBilling",
+    "PaymentMethod"
+  ],
+  "dataset": "IBM Telco Customer Churn (7043 rows)",
+  "model_type": "XGBClassifier (SMOTE + preprocessing pipeline)"
+}
